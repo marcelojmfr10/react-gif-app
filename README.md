@@ -1,8 +1,38 @@
-# React + Vite
+# 04-gif-expert-app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Buscador de GIFs por categorías (Giphy).
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 18.2.0
+- Vite 6.2.0
+- Jest 29.7.0
+
+## Arquitectura
+
+- `GifExpertApp` guarda categorías; cada `GifGrid` usa `useFetchGifs` → `getGifs`.
+
+### Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `src/components/` | AddCategory, GifGrid, GifItem |
+| `src/hooks/` | useFetchGifs |
+| `src/helpers/` | getGifs |
+
+## Puesta en marcha
+
+```bash
+yarn install
+yarn dev
+```
+
+## Scripts
+
+| Comando | Ejecuta |
+|---|---|
+| `yarn dev` | `vite` |
+| `yarn build` | `vite build` |
+| `yarn lint` | `eslint .` |
+| `yarn preview` | `vite preview` |
+| `yarn test` | `jest --watchAll` |
