@@ -1,15 +1,19 @@
-import PropTypes from "prop-types";
 import { useState } from "react";
+import type { ChangeEvent, SubmitEvent } from "react";
+
+interface AddCategoryProps {
+  onNewCategory: (category: string) => void;
+}
 
 // setCategories
-export const AddCategory = ({ onNewCategory }) => {
+export const AddCategory = ({ onNewCategory }: AddCategoryProps) => {
   const [inputValue, setInputValue] = useState("");
 
-  const onInputChange = ({ target }) => {
+  const onInputChange = ({ target }: ChangeEvent<HTMLInputElement>) => {
     setInputValue(target.value);
   };
 
-  const onSubmit = (event) => {
+  const onSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     // console.log('hola mundo desde pruebas');
     event.preventDefault();
     // console.log(inputValue);
@@ -30,8 +34,4 @@ export const AddCategory = ({ onNewCategory }) => {
       ></input>
     </form>
   );
-};
-
-AddCategory.propTypes = {
-  onNewCategory: PropTypes.func.isRequired,
 };

@@ -4,7 +4,7 @@ import { AddCategory, GifGrid } from "./components";
 export const GifExpertApp = () => {
   const [categories, setCategories] = useState(["One Punch"]);
 
-  const onAddCategory = (newCategory) => {
+  const onAddCategory = (newCategory: string) => {
     // categories.push('Valorant'); no utilizar, ya que esto provoca una mutación
     // console.log(newCategory);
     if (categories.includes(newCategory)) return;

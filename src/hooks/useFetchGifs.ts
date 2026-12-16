@@ -1,8 +1,9 @@
 import { useState, useEffect } from "react";
 import { getGifs } from "../helpers/getGifs";
+import type { Gif } from "../types/gif";
 
-export const useFetchGifs = (category) => {
-  const [images, setImages] = useState([]);
+export const useFetchGifs = (category: string) => {
+  const [images, setImages] = useState<Gif[]>([]);
   const [isLoading, setIsLoading] = useState(true);
 
   const getImages = async () => {
