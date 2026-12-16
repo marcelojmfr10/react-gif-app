@@ -17,7 +17,7 @@ export default [
         sourceType: 'module',
       },
     },
-    settings: { react: { version: '18.3' } },
+    settings: { react: { version: 'detect' } },
     plugins: {
       react,
       'react-hooks': reactHooks,
@@ -34,5 +34,13 @@ export default [
         { allowConstantExport: true },
       ],
     },
+  },
+  {
+    files: ['tests/**/*.{js,jsx}'],
+    languageOptions: { globals: globals.jest },
+  },
+  {
+    files: ['**/*.cjs'],
+    languageOptions: { sourceType: 'commonjs', globals: globals.node },
   },
 ]

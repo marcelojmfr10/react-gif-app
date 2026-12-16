@@ -37,7 +37,6 @@ describe("Pruebas en AddCategory", () => {
     const onNewCategory = jest.fn();
 
     render(<AddCategory onNewCategory={onNewCategory} />);
-    const input = screen.getByRole("textbox");
     const form = screen.getByRole("form");
 
     fireEvent.submit(form);
