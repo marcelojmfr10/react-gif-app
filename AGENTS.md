@@ -4,7 +4,7 @@ Buscador de GIFs por categorías (Giphy).
 
 ## Stack
 
-- React 18.2.0
+- React 19.3.1
 - Vite 6.2.0
 - Jest 29.7.0
 

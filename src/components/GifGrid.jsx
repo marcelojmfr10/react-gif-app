@@ -1,5 +1,3 @@
-import { useEffect, useState } from "react";
-
 import PropTypes from "prop-types";
 
 import { GifItem } from "./GifItem";
