@@ -5,7 +5,7 @@ describe("Pruebas en AddCategory", () => {
   test("Debe de cambiar el valor de la caja de texto", () => {
     render(<AddCategory onNewCategory={() => {}} />);
 
-    const input = screen.getByRole("textbox");
+    const input = screen.getByRole<HTMLInputElement>("textbox");
 
     fireEvent.input(input, { target: { value: "Saitama" } });
     expect(input.value).toBe("Saitama");
@@ -19,7 +19,7 @@ describe("Pruebas en AddCategory", () => {
     const onNewCategory = jest.fn();
 
     render(<AddCategory onNewCategory={onNewCategory} />);
-    const input = screen.getByRole("textbox");
+    const input = screen.getByRole<HTMLInputElement>("textbox");
     const form = screen.getByRole("form");
 
     fireEvent.input(input, { target: { value: inputValue } });

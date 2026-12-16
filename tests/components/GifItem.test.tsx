@@ -16,7 +16,7 @@ describe("Pruebas en GifItem", () => {
     // expect(screen.getByRole('img').src).toBe(url);
     // expect(screen.getByRole('img').alt).toBe(title);
 
-    const { src, alt } = screen.getByRole("img");
+    const { src, alt } = screen.getByRole<HTMLImageElement>("img");
     expect(src).toBe(url);
     expect(alt).toBe(title);
   });

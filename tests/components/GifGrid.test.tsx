@@ -7,7 +7,7 @@ jest.mock("../../src/hooks/useFetchGifs");
 describe("Pruebas en GifGrid", () => {
   const category = "One Punch";
   test("Debe de mostrar el loading inicialmente", () => {
-    useFetchGifs.mockReturnValue({
+    jest.mocked(useFetchGifs).mockReturnValue({
       images: [],
       isLoading: true,
     });
@@ -33,7 +33,7 @@ describe("Pruebas en GifGrid", () => {
       },
     ];
 
-    useFetchGifs.mockReturnValue({
+    jest.mocked(useFetchGifs).mockReturnValue({
       images: gifs,
       isLoading: false,
     });

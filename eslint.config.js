@@ -45,10 +45,6 @@ export default [
     rules: { 'react/prop-types': 'off' },
   },
   {
-    files: ['tests/**/*.{js,jsx}'],
-    languageOptions: { globals: globals.jest },
-  },
-  {
     files: ['**/*.cjs'],
     languageOptions: { sourceType: 'commonjs', globals: globals.node },
   },
