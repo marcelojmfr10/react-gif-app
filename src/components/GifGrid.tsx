@@ -1,10 +1,12 @@
-import PropTypes from "prop-types";
-
 import { GifItem } from "./GifItem";
 import { useFetchGifs } from "../hooks/useFetchGifs";
 // import { getGifs } from '../helpers/getGifs';
 
-export const GifGrid = ({ category }) => {
+interface GifGridProps {
+  category: string;
+}
+
+export const GifGrid = ({ category }: GifGridProps) => {
   const { images, isLoading } = useFetchGifs(category);
 
   // const [images, setImages] = useState([]);
@@ -34,8 +36,4 @@ export const GifGrid = ({ category }) => {
       </div>
     </>
   );
-};
-
-GifGrid.propTypes = {
-  category: PropTypes.string.isRequired,
 };

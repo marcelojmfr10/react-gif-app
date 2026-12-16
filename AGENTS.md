@@ -5,6 +5,7 @@ Buscador de GIFs por categorías (Giphy).
 ## Stack
 
 - React 19.3.1
+- TypeScript 6.0.3
 - Vite 6.2.0
 - Jest 29.7.0
 
@@ -15,7 +16,8 @@ Gestor de paquetes: `yarn`.
 | Comando | Ejecuta |
 |---|---|
 | `yarn dev` | `vite` |
-| `yarn build` | `vite build` |
+| `yarn build` | `tsc --noEmit && vite build` |
+| `yarn typecheck` | `tsc --noEmit` |
 | `yarn lint` | `eslint .` |
 | `yarn preview` | `vite preview` |
 | `yarn test` | `jest --watchAll` |
@@ -27,6 +29,7 @@ Gestor de paquetes: `yarn`.
 | `src/components/` | AddCategory, GifGrid, GifItem |
 | `src/hooks/` | useFetchGifs |
 | `src/helpers/` | getGifs |
+| `src/types/` | Gif, GiphySearchResponse |
 
 ## Arquitectura
 
@@ -34,7 +37,8 @@ Gestor de paquetes: `yarn`.
 
 ## Convenciones
 
-- JSX en JavaScript, componentes funcionales con named exports.
+- TypeScript estricto (`.ts`/`.tsx`); props tipadas con interfaces o tipos, sin `prop-types`.
+- Componentes funcionales con named exports.
 - Tests con Jest + Testing Library en `tests/` replicando `src/`.
 
 Más detalle en [README.md](./README.md).
